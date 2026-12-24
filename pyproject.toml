@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "photography-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Photography Ai automation via MCP. Includes analyze exif, map photo locations, find duplicates. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-photography-ai-mcp = "server:main"
-photography_ai_mcp = "server:main"
+photography-ai-mcp = "photography_ai_mcp.server:main"
+photography_ai_mcp = "photography_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["photography_ai_mcp"]
